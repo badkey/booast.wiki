@@ -1,1 +1,3 @@
-booast stands for *bad object oriented simulation toolbox*. It is _bad_ as the author's last name is spoken _badkey_ in English.
+*booast* stands for *bad object oriented simulation toolbox*. It is
+ /bad/ as the author's last name is spoken /badkey/ in English
+ (mostly).
