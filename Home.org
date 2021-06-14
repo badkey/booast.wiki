@@ -1,3 +1,3 @@
 Welcome to the booast wiki!
 
-We will gather some information on the booast library here.
+We will gather some information on the [[booast]] library here.
